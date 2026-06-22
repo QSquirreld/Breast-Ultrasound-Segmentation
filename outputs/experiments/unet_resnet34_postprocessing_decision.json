@@ -1,0 +1,10 @@
+{
+    "model": "unet_resnet34",
+    "threshold": 0.5,
+    "selected_postprocessing": {
+        "min_component_area_ratio": 0.001,
+        "fill_holes": true
+    },
+    "selection_metric": "validation_dice",
+    "note": "Postprocessing parameters were selected on validation set and evaluated on test set."
+}

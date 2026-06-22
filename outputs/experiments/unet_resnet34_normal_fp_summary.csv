@@ -1,0 +1,5 @@
+area_threshold,experiment_name,normal_samples,normal_with_prediction,normal_fp_rate,mean_pred_area_ratio_on_normal,max_pred_area_ratio_on_normal
+0.0,unet_resnet34,20,0,0.0,0.0,0.0
+0.005,unet_resnet34,20,0,0.0,0.0,0.0
+0.01,unet_resnet34,20,0,0.0,0.0,0.0
+0.03,unet_resnet34,20,0,0.0,0.0,0.0

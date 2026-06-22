@@ -1,0 +1,4 @@
+role,experiment_name,description,architecture,encoder_name,params_m,weights_size_mb,test_dice,test_iou,test_precision,test_recall,avg_inference_time_per_image_ms
+final_quality_model,unet_resnet34,Основная модель по качеству сегментации.,Unet,resnet34,24.436369,93.381911277771,0.8211783170700073,0.6966094970703125,0.8343175649642944,0.8084465265274048,9.113805076925242
+balanced_model,fpn_resnet18,"Компромисс между качеством, размером и скоростью.",FPN,resnet18,13.047233,49.85964012145996,0.8132914900779724,0.6853338479995728,0.8607160449028015,0.7708202004432678,5.2701621538461065
+low_resource_model,linknet_mobilenet_v2,Самая компактная и быстрая модель.,Linknet,mobilenet_v2,4.319859,16.75314712524414,0.7286012172698975,0.5730705857276917,0.6378933191299438,0.8493826985359192,4.5526045042746635

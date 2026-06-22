@@ -1,0 +1,4 @@
+experiment_name,normal_samples,normal_with_prediction,normal_fp_rate,mean_pred_area_ratio_on_normal,max_pred_area_ratio_on_normal,mean_fp_area_ratio_on_normal,max_fp_area_ratio_on_normal
+unet_resnet34,20,0,0.0,0.0,0.0,0.0,0.0
+fpn_resnet18,20,4,0.2,0.005408732096354166,0.06782362196180555,0.005408732096354166,0.06782362196180555
+linknet_mobilenet_v2,20,20,1.0,0.01412387424045139,0.1006808810763889,0.01412387424045139,0.1006808810763889

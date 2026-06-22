@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./outputs:/app/outputs
+      - ./models:/app/models:ro
+      - ./data/test_samples:/app/data/test_samples:ro
+    restart: unless-stopped

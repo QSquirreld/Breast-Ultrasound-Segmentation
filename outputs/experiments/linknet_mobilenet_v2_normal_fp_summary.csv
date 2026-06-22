@@ -1,0 +1,5 @@
+area_threshold,experiment_name,normal_samples,normal_with_prediction,normal_fp_rate,mean_pred_area_ratio_on_normal,max_pred_area_ratio_on_normal
+0.0,linknet_mobilenet_v2,20,20,1.0,0.007451375325520833,0.04930284288194445
+0.005,linknet_mobilenet_v2,20,3,0.15,0.007451375325520833,0.04930284288194445
+0.01,linknet_mobilenet_v2,20,3,0.15,0.007451375325520833,0.04930284288194445
+0.03,linknet_mobilenet_v2,20,3,0.15,0.007451375325520833,0.04930284288194445

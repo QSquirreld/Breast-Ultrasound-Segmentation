@@ -1,0 +1,6 @@
+experiment_name,sample_id,class_name,image_path,dice,iou,precision,recall,pred_area_ratio,true_area_ratio,fp_area_ratio,has_prediction
+linknet_mobilenet_v2,sample_0758,normal,/content/breast_ultrasound_segmentation/data/raw/Dataset_BUSI_with_GT/normal/normal (8).png,0.0,0.0,0.0,1.0,0.04930284288194445,0.0,0.04930284288194445,True
+linknet_mobilenet_v2,sample_0670,normal,/content/breast_ultrasound_segmentation/data/raw/Dataset_BUSI_with_GT/normal/normal (12).png,0.0,0.0,0.0,1.0,0.049092610677083336,0.0,0.049092610677083336,True
+linknet_mobilenet_v2,sample_0709,normal,/content/breast_ultrasound_segmentation/data/raw/Dataset_BUSI_with_GT/normal/normal (35).png,0.0,0.0,0.0,1.0,0.03874376085069445,0.0,0.03874376085069445,True
+linknet_mobilenet_v2,sample_0746,normal,/content/breast_ultrasound_segmentation/data/raw/Dataset_BUSI_with_GT/normal/normal (69).png,0.0,0.0,0.0,1.0,0.003668891059027778,0.0,0.003668891059027778,True
+linknet_mobilenet_v2,sample_0674,normal,/content/breast_ultrasound_segmentation/data/raw/Dataset_BUSI_with_GT/normal/normal (123).png,0.0,0.0,0.0,1.0,0.002529568142361111,0.0,0.002529568142361111,True

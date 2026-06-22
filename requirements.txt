@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+opencv-python-headless
+pillow
+numpy
+pandas
+pydantic
+pytest
+httpx
+requests
+streamlit

@@ -1,0 +1,4 @@
+split,benign,malignant,normal
+test,66,31,20
+train,306,147,93
+val,65,32,20

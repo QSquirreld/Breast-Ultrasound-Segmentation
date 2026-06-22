@@ -1,0 +1,22 @@
+{
+  "num_samples": 780,
+  "class_distribution": {
+    "benign": 437,
+    "malignant": 210,
+    "normal": 133
+  },
+  "num_read_errors": 0,
+  "num_images_with_multiple_masks": 17,
+  "image_size": {
+    "min_height": 310,
+    "max_height": 719,
+    "min_width": 190,
+    "max_width": 1048
+  },
+  "lesion_mask_area_ratio": {
+    "mean": 0.09435428270719869,
+    "median": 0.057643094002306806,
+    "min": 0.002812360053739364,
+    "max": 0.5629242238789363
+  }
+}

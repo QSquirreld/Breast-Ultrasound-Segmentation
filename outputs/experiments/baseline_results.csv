@@ -1,0 +1,2 @@
+experiment_name,architecture,encoder_name,encoder_weights,image_size,batch_size,epochs,learning_rate,threshold,total_params,trainable_params,test_dice,test_iou,test_precision,test_recall,test_pixel_accuracy,test_loss
+baseline_unet_mobilenet_v2,Unet,mobilenet_v2,imagenet,384,8,10,0.0001,0.5,6628945,6628945,0.7764386534690857,0.6345727443695068,0.7531213164329529,0.8012459874153137,0.957917332649231,0.2188955958072956

@@ -1,0 +1,3 @@
+experiment_name,threshold,min_component_area_ratio,fill_holes,dice,iou,precision,recall,pixel_accuracy,normal_fp_rate_0_005,mean_pred_area_ratio_on_normal,max_pred_area_ratio_on_normal,lesion_empty_prediction_rate,lesion_tiny_prediction_rate
+unet_resnet34,0.5,0.0,False,0.8211783170700073,0.6966094970703125,0.8343175649642944,0.8084465265274048,0.9678869247436523,0.0,0.0,0.0,0.08247422680412371,0.09278350515463918
+unet_resnet34,0.5,0.001,True,0.8220440149307251,0.6978563070297241,0.8347643613815308,0.8097054958343506,0.968026340007782,0.0,0.0,0.0,0.09278350515463918,0.09278350515463918

@@ -1,0 +1,91 @@
+{
+    "model": "unet_resnet34",
+    "threshold": 0.5,
+    "postprocessing_enabled": false,
+    "n_iterations": 2000,
+    "full_test": [
+        {
+            "metric": "dice",
+            "full_test_value": 0.8211783342865472,
+            "bootstrap_mean": 0.820695071389551,
+            "bootstrap_std": 0.024343367322046693,
+            "ci_2_5": 0.7686072162835081,
+            "ci_97_5": 0.863769786640755
+        },
+        {
+            "metric": "iou",
+            "full_test_value": 0.6966094687355016,
+            "bootstrap_mean": 0.6966326116506438,
+            "bootstrap_std": 0.03483375546521195,
+            "ci_2_5": 0.6241771359920779,
+            "ci_97_5": 0.7602066698155256
+        },
+        {
+            "metric": "precision",
+            "full_test_value": 0.8343175667964294,
+            "bootstrap_mean": 0.8353797069574769,
+            "bootstrap_std": 0.03446967409082397,
+            "ci_2_5": 0.7597950331308496,
+            "ci_97_5": 0.8961295074604264
+        },
+        {
+            "metric": "recall",
+            "full_test_value": 0.8084465312316376,
+            "bootstrap_mean": 0.80749062065042,
+            "bootstrap_std": 0.028640630682370743,
+            "ci_2_5": 0.7476936108719084,
+            "ci_97_5": 0.8591706824117884
+        },
+        {
+            "metric": "pixel_accuracy",
+            "full_test_value": 0.9678869292720148,
+            "bootstrap_mean": 0.9679937805581467,
+            "bootstrap_std": 0.004848235268191,
+            "ci_2_5": 0.9575283083141304,
+            "ci_97_5": 0.976687198939594
+        }
+    ],
+    "lesion_only": [
+        {
+            "metric": "dice",
+            "full_test_value": 0.8211783342865472,
+            "bootstrap_mean": 0.8204089499922637,
+            "bootstrap_std": 0.024424731230713707,
+            "ci_2_5": 0.7673694481413429,
+            "ci_97_5": 0.8644733326916788
+        },
+        {
+            "metric": "iou",
+            "full_test_value": 0.6966094687355016,
+            "bootstrap_mean": 0.6962251311640173,
+            "bootstrap_std": 0.034913984645521604,
+            "ci_2_5": 0.6225461854627387,
+            "ci_97_5": 0.7612972552582403
+        },
+        {
+            "metric": "precision",
+            "full_test_value": 0.8343175667964294,
+            "bootstrap_mean": 0.8342909767827982,
+            "bootstrap_std": 0.0352678494530853,
+            "ci_2_5": 0.7590798571598096,
+            "ci_97_5": 0.8960370932216243
+        },
+        {
+            "metric": "recall",
+            "full_test_value": 0.8084465312316376,
+            "bootstrap_mean": 0.8080455053117246,
+            "bootstrap_std": 0.029114159933293058,
+            "ci_2_5": 0.7450499622791235,
+            "ci_97_5": 0.8598353528338055
+        },
+        {
+            "metric": "pixel_accuracy",
+            "full_test_value": 0.9612656775755231,
+            "bootstrap_mean": 0.9612328383193326,
+            "bootstrap_std": 0.005702538879595505,
+            "ci_2_5": 0.950050974493031,
+            "ci_97_5": 0.9715516010647036
+        }
+    ],
+    "conclusion": "Bootstrap confidence intervals show that the model quality is reasonably stable, but the intervals are not very narrow due to the limited test set size. Dice and IoU estimates are similar for full test set and lesion-only subset."
+}

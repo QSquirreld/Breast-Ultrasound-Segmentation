@@ -1,0 +1,6 @@
+{
+    "model": "unet_resnet34",
+    "final_threshold": 0.5,
+    "recall_oriented_threshold": 0.25,
+    "reason": "Threshold 0.5 has better test Dice/IoU and Precision. Threshold 0.25 improves Recall and reduces empty predictions, but slightly decreases overall test quality."
+}

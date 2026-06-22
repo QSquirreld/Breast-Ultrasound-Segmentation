@@ -1,0 +1,202 @@
+{
+    "final_model_summary": {
+        "experiment_name": "unet_resnet34",
+        "architecture": "Unet",
+        "encoder_name": "resnet34",
+        "params_m": 24.436369,
+        "weights_size_mb": 93.381911277771,
+        "test_dice": 0.8211783170700073,
+        "test_iou": 0.6966094970703125,
+        "test_precision": 0.8343175649642944,
+        "test_recall": 0.8084465265274048,
+        "test_pixel_accuracy": 0.9678869247436525,
+        "avg_inference_time_per_image_ms": 9.113805076925242,
+        "peak_gpu_memory_mb": 733.8916015625,
+        "threshold": 0.5,
+        "postprocessing_enabled": false
+    },
+    "final_model_config": {
+        "experiment_name": "unet_resnet34",
+        "architecture": "Unet",
+        "encoder_name": "resnet34",
+        "encoder_weights": "imagenet",
+        "in_channels": 3,
+        "classes": 1,
+        "image_size": 384,
+        "batch_size": 8,
+        "optimizer": "AdamW",
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "scheduler": "ReduceLROnPlateau",
+        "epochs": 10,
+        "loss": "0.5 * DiceLoss + 0.5 * SoftBCEWithLogitsLoss",
+        "threshold": 0.5,
+        "seed": 42,
+        "experiment_role": "deeper_unet_encoder",
+        "postprocessing_enabled": false,
+        "min_component_area_ratio": 0.0,
+        "fill_holes": false
+    },
+    "final_inference_pipeline": {
+        "model": "unet_resnet34",
+        "architecture": "Unet",
+        "encoder_name": "resnet34",
+        "encoder_weights": "imagenet",
+        "input_size": 384,
+        "normalization": {
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "threshold": 0.5,
+        "postprocessing": {
+            "enabled": false,
+            "min_component_area_ratio": 0.0,
+            "fill_holes": false
+        },
+        "outputs": [
+            "binary_mask",
+            "overlay_image",
+            "mask_area_pixels",
+            "mask_area_ratio",
+            "inference_time_ms",
+            "model_version"
+        ]
+    },
+    "selected_model_roles": [
+        {
+            "role": "final_quality_model",
+            "experiment_name": "unet_resnet34",
+            "description": "Основная модель по качеству сегментации.",
+            "architecture": "Unet",
+            "encoder_name": "resnet34",
+            "params_m": 24.436369,
+            "weights_size_mb": 93.381911277771,
+            "test_dice": 0.8211783170700073,
+            "test_iou": 0.6966094970703125,
+            "test_precision": 0.8343175649642944,
+            "test_recall": 0.8084465265274048,
+            "avg_inference_time_per_image_ms": 9.113805076925242
+        },
+        {
+            "role": "balanced_model",
+            "experiment_name": "fpn_resnet18",
+            "description": "Компромисс между качеством, размером и скоростью.",
+            "architecture": "FPN",
+            "encoder_name": "resnet18",
+            "params_m": 13.047233,
+            "weights_size_mb": 49.85964012145996,
+            "test_dice": 0.8132914900779724,
+            "test_iou": 0.6853338479995728,
+            "test_precision": 0.8607160449028015,
+            "test_recall": 0.7708202004432678,
+            "avg_inference_time_per_image_ms": 5.2701621538461065
+        },
+        {
+            "role": "low_resource_model",
+            "experiment_name": "linknet_mobilenet_v2",
+            "description": "Самая компактная и быстрая модель.",
+            "architecture": "Linknet",
+            "encoder_name": "mobilenet_v2",
+            "params_m": 4.319859,
+            "weights_size_mb": 16.75314712524414,
+            "test_dice": 0.7286012172698975,
+            "test_iou": 0.5730705857276917,
+            "test_precision": 0.6378933191299438,
+            "test_recall": 0.8493826985359192,
+            "avg_inference_time_per_image_ms": 4.5526045042746635
+        }
+    ],
+    "bootstrap_summary": [
+        {
+            "metric": "dice",
+            "full_test_value": 0.8211783342865472,
+            "bootstrap_mean": 0.820695071389551,
+            "bootstrap_std": 0.024343367322046693,
+            "ci_2_5": 0.7686072162835081,
+            "ci_97_5": 0.863769786640755
+        },
+        {
+            "metric": "iou",
+            "full_test_value": 0.6966094687355016,
+            "bootstrap_mean": 0.6966326116506438,
+            "bootstrap_std": 0.03483375546521195,
+            "ci_2_5": 0.6241771359920779,
+            "ci_97_5": 0.7602066698155256
+        },
+        {
+            "metric": "precision",
+            "full_test_value": 0.8343175667964294,
+            "bootstrap_mean": 0.8353797069574769,
+            "bootstrap_std": 0.03446967409082397,
+            "ci_2_5": 0.7597950331308496,
+            "ci_97_5": 0.8961295074604264
+        },
+        {
+            "metric": "recall",
+            "full_test_value": 0.8084465312316376,
+            "bootstrap_mean": 0.80749062065042,
+            "bootstrap_std": 0.028640630682370743,
+            "ci_2_5": 0.7476936108719084,
+            "ci_97_5": 0.8591706824117884
+        },
+        {
+            "metric": "pixel_accuracy",
+            "full_test_value": 0.9678869292720148,
+            "bootstrap_mean": 0.9679937805581467,
+            "bootstrap_std": 0.004848235268191,
+            "ci_2_5": 0.9575283083141304,
+            "ci_97_5": 0.976687198939594
+        }
+    ],
+    "lesion_bootstrap_summary": [
+        {
+            "metric": "dice",
+            "full_test_value": 0.8211783342865472,
+            "bootstrap_mean": 0.8204089499922637,
+            "bootstrap_std": 0.024424731230713707,
+            "ci_2_5": 0.7673694481413429,
+            "ci_97_5": 0.8644733326916788
+        },
+        {
+            "metric": "iou",
+            "full_test_value": 0.6966094687355016,
+            "bootstrap_mean": 0.6962251311640173,
+            "bootstrap_std": 0.034913984645521604,
+            "ci_2_5": 0.6225461854627387,
+            "ci_97_5": 0.7612972552582403
+        },
+        {
+            "metric": "precision",
+            "full_test_value": 0.8343175667964294,
+            "bootstrap_mean": 0.8342909767827982,
+            "bootstrap_std": 0.0352678494530853,
+            "ci_2_5": 0.7590798571598096,
+            "ci_97_5": 0.8960370932216243
+        },
+        {
+            "metric": "recall",
+            "full_test_value": 0.8084465312316376,
+            "bootstrap_mean": 0.8080455053117246,
+            "bootstrap_std": 0.029114159933293058,
+            "ci_2_5": 0.7450499622791235,
+            "ci_97_5": 0.8598353528338055
+        },
+        {
+            "metric": "pixel_accuracy",
+            "full_test_value": 0.9612656775755231,
+            "bootstrap_mean": 0.9612328383193326,
+            "bootstrap_std": 0.005702538879595505,
+            "ci_2_5": 0.950050974493031,
+            "ci_97_5": 0.9715516010647036
+        }
+    ],
+    "decision": "U-Net + ResNet34 is selected as the final quality model. Threshold 0.5 is used. Postprocessing is disabled because it only slightly improves Dice/IoU while increasing empty predictions on lesion images."
+}

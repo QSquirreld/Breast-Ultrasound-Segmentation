@@ -1,0 +1,8 @@
+{
+    "model": "unet_resnet34",
+    "threshold": 0.5,
+    "postprocessing_enabled": false,
+    "n_iterations": 2000,
+    "random_seed": 42,
+    "method": "Bootstrap over test samples with replacement. Metrics are computed from aggregated TP, FP, FN and TN."
+}
